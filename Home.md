@@ -7,6 +7,7 @@ Welcome to the zabbix wiki!
 
 2. Move files
 > mv zabbix/scripts/*.sh /etc/zabbix/scripts
+
 > mv zabbix/zabbix_agentd.d/* /etc/zabbix/zabbix_agentd.d
 
 3. Agent restart
