@@ -18,8 +18,11 @@ Welcome to the zabbix wiki!
 
 5. Create Regular Expressions for your monitoring service
 > Administration->General->Regular expressions
+
 > Name: Process for Linux Discovery
+
 > Expressions: ex) ^(zabbix_agentd)($|[#][0-9])	[Result is TRUE]
+
 > Please change the configuration for your service
 
 Thank you
